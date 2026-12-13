@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">18650 Batarya Mimarı</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_design">Tasarım</string>
+    <string name="nav_schematic">Şema &amp; BMS</string>
+    <string name="nav_checklist">Kontrol</string>
+    <string name="nav_prompt">Görsel İstemi</string>
+
+    <!-- Header & General -->
+    <string name="header_subtitle">Çevrimdışı Li-Ion Paket Mühendisliği</string>
+    <string name="badge_assumption">Varsayım: 2500mAh / 10A</string>
+    <string name="badge_assumption_capacity">Varsayım: 2500mAh</string>
+    <string name="badge_assumption_cdr">Varsayım: 10A CDR</string>
+    <string name="action_copy">Panoya Kopyala</string>
+    <string name="action_reset_checklist">Listeyi Sıfırla</string>
+    <string name="snackbar_copied">İstem panoya kopyalandı</string>
+    <string name="snackbar_checklist_reset">Kontrol listesi sıfırlandı</string>
+
+    <!-- Validation -->
+    <string name="error_invalid_capacity">Geçerli ve 0\'dan büyük bir kapasite (mAh) girin.</string>
+    <string name="error_invalid_cdr">Geçerli ve 0\'dan büyük bir CDR akımı (A) girin.</string>
+    <string name="error_invalid_load">Hedef yük akımı 0\'dan büyük bir sayı olmalıdır.</string>
+    <string name="error_fix_inputs_banner">Hesaplama ve şema güncellemesi için kırmızı işaretli sayısal girdileri düzeltin.</string>
+</resources>

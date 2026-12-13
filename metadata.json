@@ -1,0 +1,6 @@
+{
+  "name": "18650 Batarya Mimarı",
+  "description": "18650 lityum-iyon batarya paketi tasarımı, saf nikel şerit darboğaz analizi, BMS bağlantı şeması, güvenlik kontrol listesi ve Nano Banana 3 CAD istemi üreticisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
